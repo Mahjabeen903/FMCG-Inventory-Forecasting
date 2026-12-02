@@ -6,8 +6,6 @@ Stockwise: demand forecasting, stockout risk and replenishment tool for FMCG dis
 
 Stockwise helps a warehouse or procurement manager answer one question every day: *what should I order today, and how much?*
 
-**Live demo:** https://YOUR-USERNAME.github.io/stockwise/
-
 ## The problem
 
 A distributor stocks 100+ products. Popular items run out before the next delivery and sales are lost. Slow items sit on shelves and tie up cash. Reorders are usually decided by habit, and nobody can check every product every day.
