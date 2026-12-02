@@ -1,5 +1,6 @@
-fmcg-inventory-forecasting
-Stockwise: demand forecasting, stockout risk and replenishment tool for FMCG distributors. Runs in the browser, works offline
+FMCG-Inventory-Forecasting
+
+demand forecasting, stockout risk and replenishment tool for FMCG distributors. Runs in the browser, works offline
 
 **Demand forecasting, stockout risk and replenishment for FMCG distributors.**
 
